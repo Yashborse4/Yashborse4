@@ -1,140 +1,257 @@
-# 👋 Hello, I'm Yash Borse!
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=28&duration=3500&pause=1000&color=38BDF8&background=00000000&center=true&vCenter=true&width=750&lines=Full-Stack+Engineer+🚀;Spring+Boot+%7C+React+Native+Developer+📱;Software+Engineer+Intern+at+HAL+✈️;Building+Scalable+%26+Secure+Solutions+💡" alt="Typing SVG" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Yash Borse — Full-Stack Engineer" src="./assets/hero-dark.svg" width="100%" />
+</picture>
+
+<br/>
+<br/>
+
+<a href="https://yashborse.me/"><img src="https://img.shields.io/badge/Portfolio-yashborse.me-1A56DB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://linkedin.com/in/yashborse"><img src="https://img.shields.io/badge/LinkedIn-Yash_Borse-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://github.com/Yashborse4"><img src="https://img.shields.io/badge/GitHub-Yashborse4-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+&nbsp;
+<a href="mailto:yashborse432005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-5B4FCF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
 </div>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+## About
+
+> *"Turning complex logic into elegant, high-performance software."*
+
+I'm a **Full-Stack Engineer** specializing in **Spring Boot** backends and **React Native** cross-platform mobile apps. Currently, I'm a **Cross-Platform Mobile Developer Intern** at **Hindustan Aeronautics Limited (HAL)**, where I architect secure, offline-first mobile ecosystems that modernize critical enterprise operations.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Enterprise Solutions</strong><br/>
+      Operational software built for high-security, low-network aerospace environments.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Security-First Architecture</strong><br/>
+      JWT/OAuth flows, encrypted local storage, and strict role-based access control (RBAC).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Performance Driven</strong><br/>
+      Multi-threading, caching, and query optimization for scalable backend microservices.
+    </td>
+    <td width="50%" valign="top">
+      <strong>DevOps &amp; Reliability</strong><br/>
+      Docker containerization, event-driven pipelines with Kafka, and disciplined Git workflows.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+## Experience
+
+### Cross-Platform Mobile Developer Intern
+**Hindustan Aeronautics Limited (HAL)** &nbsp;·&nbsp; `Oct 2024 – Present`
+
+- **Offline-First Ecosystem** — Architected a secure React Native mobile platform for internal auditing in low-to-no network areas, reducing inspection errors by **45%** and cutting audit rework time by **30%**.
+- **Device Hardening** — Built a custom hardened Android launcher and MDM agent to restrict device usage, cutting misuse incidents by **65%**.
+- **Encrypted Storage & Sync** — Engineered an encrypted offline workflow with **SQLite** and **Redux**, enabling instant audits with **100%** data integrity upon server re-sync.
+- **Access Control & Compliance** — Partnered with cybersecurity teams to implement strict RBAC, decreasing unauthorized actions by **70%** and improving audit compliance by **90%**.
+
+<br/>
+
 <div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-yashborse.tech-0284c7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yashborse.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Borse-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashborse)
-[![GitHub](https://img.shields.io/badge/GitHub-Yashborse4-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashborse4)
-[![Email](https://img.shields.io/badge/Email-yashborse432005%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashborse432005@gmail.com)
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg" />
+  <img alt="Measurable Impact at HAL: -45% Inspection Errors, -30% Audit Rework Time, -70% Unauthorized Actions, +90% Audit Compliance" src="./assets/impact-dark.svg" width="100%" />
+</picture>
 </div>
 
----
+<br/>
 
-## 🎯 **About Me**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
-> **"Turning complex logic into elegant, high-performance software."**
-
-I am a **Full-Stack Engineer** specializing in **Spring Boot** backends and **React Native** cross-platform mobile apps. Currently, I am a **Cross-Platform Mobile Developer Intern** at **HAL (Hindustan Aeronautics Limited)**, where I architect secure, offline-first mobile ecosystems that modernize critical enterprise operations.
-
-### 🌟 Key Highlights:
-* 🚀 **Enterprise Solutions**: Successfully built operational software deployed in high-security, low-network aerospace environments.
-* 🛡️ **Security-First**: Experienced in implementing secure JWT/OAuth protocols, encrypted local storage, and strict role-based access control (RBAC).
-* ⚙️ **Performance Driven**: Passionate about multi-threading, caching, and database query optimization to scale backend microservices.
-* 📦 **DevOps & Integrity**: Proficient in containerization with Docker, event-driven architecture with Kafka, and clean Git workflows.
-
----
-
-## 🛠️ **Tech Stack & Tooling**
-
-<div align="center">
+## Tech Stack
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
-| **Backend Frameworks** | ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) |
-| **Mobile & Frontend** | ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white) |
-| **APIs & Security** | ![REST API](https://img.shields.io/badge/-REST_API-02569B?style=flat-square&logo=api&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![WebSockets](https://img.shields.io/badge/-WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white) ![JWT / Auth](https://img.shields.io/badge/-JWT%20%2F%20OAuth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
-| **Databases & Event Broker** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/-Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white) |
-| **DevOps & Containers** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| **Testing & Productivity** | ![Jest](https://img.shields.io/badge/-Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![IntelliJ](https://img.shields.io/badge/-IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white) |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-232834?style=flat&logo=openjdk&logoColor=F89820) ![JavaScript](https://img.shields.io/badge/JavaScript-232834?style=flat&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-232834?style=flat&logo=typescript&logoColor=3178C6) ![Python](https://img.shields.io/badge/Python-232834?style=flat&logo=python&logoColor=3776AB) ![Kotlin](https://img.shields.io/badge/Kotlin-232834?style=flat&logo=kotlin&logoColor=7F52FF) |
+| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-232834?style=flat&logo=springboot&logoColor=6DB33F) ![Node.js](https://img.shields.io/badge/Node.js-232834?style=flat&logo=nodedotjs&logoColor=339933) ![FastAPI](https://img.shields.io/badge/FastAPI-232834?style=flat&logo=fastapi&logoColor=009688) |
+| **Mobile & Frontend** | ![React Native](https://img.shields.io/badge/React_Native-232834?style=flat&logo=react&logoColor=61DAFB) ![React](https://img.shields.io/badge/React-232834?style=flat&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-232834?style=flat&logo=redux&logoColor=764ABC) |
+| **APIs & Security** | ![REST API](https://img.shields.io/badge/REST_API-232834?style=flat&logo=openapiinitiative&logoColor=6BA539) ![GraphQL](https://img.shields.io/badge/GraphQL-232834?style=flat&logo=graphql&logoColor=E10098) ![WebSockets](https://img.shields.io/badge/WebSockets-232834?style=flat&logo=socketdotio&logoColor=white) ![JWT / OAuth](https://img.shields.io/badge/JWT_%2F_OAuth-232834?style=flat&logo=jsonwebtokens&logoColor=white) |
+| **Data & Messaging** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-232834?style=flat&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-232834?style=flat&logo=mysql&logoColor=4479A1) ![SQLite](https://img.shields.io/badge/SQLite-232834?style=flat&logo=sqlite&logoColor=7FCFFF) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-232834?style=flat&logo=apachekafka&logoColor=white) |
+| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-232834?style=flat&logo=docker&logoColor=2496ED) ![AWS](https://img.shields.io/badge/AWS-232834?style=flat&logo=amazonwebservices&logoColor=FF9900) ![Git](https://img.shields.io/badge/Git-232834?style=flat&logo=git&logoColor=F05032) |
+| **Testing & Tools** | ![Jest](https://img.shields.io/badge/Jest-232834?style=flat&logo=jest&logoColor=C21325) ![Postman](https://img.shields.io/badge/Postman-232834?style=flat&logo=postman&logoColor=FF6C37) ![VS Code](https://img.shields.io/badge/VS_Code-232834?style=flat&logo=visualstudiocode&logoColor=007ACC) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-232834?style=flat&logo=intellijidea&logoColor=white) |
 
-</div>
+<br/>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
-## 💼 **Professional Experience**
+## Featured Projects
 
-### 🛩️ **Cross-Platform Mobile Developer Intern**
-**Hindustan Aeronautics Limited (HAL)** • *Oct 2024 - Present*
-* **Offline-First Ecosystem**: Architected and developed a robust, secure React Native mobile ecosystem for internal auditing in low-to-no network areas, resulting in a **45% reduction in inspection errors** and cutting audit rework time by **30%**.
-* **Device Hardening**: Built a custom, hardened Android launcher and MDM agent to restrict device usage, cutting device misuse incidents by **65%**.
-* **Offline Storage & Sync**: Engineered an encrypted local data storage workflow utilizing **SQLite** and **Redux**, enabling instant audits with 100% data integrity upon server re-sync.
-* **Access Control & Compliance**: Designed and implemented strict role-based access controls (RBAC) in partnership with cybersecurity teams, decreasing unauthorized actions by **70%** and improving overall audit compliance by **90%**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yashborse4/Duplicate-File-Detection-System"><strong>Duplicate File Detection System</strong></a><br/>
+      Multi-threaded file checking engine leveraging SHA-256 hashing and bit-by-bit verification for data consistency.<br/><br/>
+      <code>Java</code> &nbsp;<code>MySQL</code> &nbsp;<code>Apache Kafka</code> &nbsp;<code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yashborse4/Campus-Surveillance"><strong>Campus Surveillance</strong></a><br/>
+      Real-time computer vision monitoring tool tracking student and visitor movements across defined campus zones.<br/><br/>
+      <code>Python</code> &nbsp;<code>OpenCV</code> &nbsp;<code>TensorFlow</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yashborse4/DailyWorkerApp"><strong>DailyWorkerApp</strong></a><br/>
+      Cross-platform workspace log and verification tracker built for gig and on-site daily workers.<br/><br/>
+      <code>React Native</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Redux</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yashborse4/AutoSMS-Mailer"><strong>AutoSMS Mailer</strong></a><br/>
+      Privacy-first Android utility that processes incoming SMS triggers offline and routes notifications to email.<br/><br/>
+      <code>Kotlin</code> &nbsp;<code>Android SDK</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yashborse4/ai-customer-support-bot"><strong>AI Customer Support Bot</strong></a><br/>
+      High-throughput, context-aware chatbot for support ticketing powered by semantic text embeddings.<br/><br/>
+      <code>Python</code> &nbsp;<code>OpenAI API</code> &nbsp;<code>FastAPI</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yashborse4/Forex-Trading-Bot-"><strong>Forex Gold Trading Bot</strong></a><br/>
+      Strategy-based algorithmic gold (XAUUSD) trading bot utilizing backtested risk management.<br/><br/>
+      <code>Python</code> &nbsp;<code>MetaTrader API</code>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-## 🚀 **Featured Projects**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
-<div align="center">
+## Developer Profile
 
-### **Featured Repositories**
-
-| Project Name | Description | Technologies |
-| :--- | :--- | :--- |
-| 🔍 **[Duplicate File Detection](https://github.com/Yashborse4/Duplicate-File-Detection-System)** | Multi-threaded file checking application leveraging SHA-256 and bit-by-bit checking for data consistency. | `Java`, `MySQL`, `Apache Kafka`, `Docker` |
-| 🏢 **[Campus Surveillance](https://github.com/Yashborse4/Campus-Surveillance)** | Real-time computer vision monitoring tool tracking student and visitor movements in defined campus zones. | `Python`, `OpenCV`, `TensorFlow` |
-| 📱 **[DailyWorkerApp](https://github.com/Yashborse4/DailyWorkerApp)** | Cross-platform workspace log and verification tracker for gig and on-site daily workers. | `React Native`, `TypeScript`, `Redux` |
-| 📧 **[AutoSMS Mailer](https://github.com/Yashborse4/AutoSMS-Mailer)** | Privacy-first utility that processes incoming SMS triggers offline and routes notifications immediately to email. | `Kotlin`, `Android SDK` |
-| 🤖 **[AI Support Bot](https://github.com/Yashborse4/ai-customer-support-bot)** | High-throughput, context-aware chatbot for company support ticketing using advanced text embeddings. | `Python`, `OpenAI API`, `FastAPI` |
-| 📈 **[Forex Gold Trading Bot](https://github.com/Yashborse4/Forex-Trading-Bot-)** | Strategy-based algorithmic gold (XAUUSD) trading bot utilizing backtested risk management. | `Python`, `MetaTrader API` |
-
-</div>
-
----
-
-## 🎨 **Developer Profile**
-
-```javascript
+```ts
 const yashBorse = {
-  role: "Full Stack Engineer",
-  currentInternship: "Cross-Platform Mobile Dev @ HAL",
-  
-  coreCompetencies: {
-    backend: ["Spring Boot", "Java Core", "Python (Django/FastAPI)", "Microservices"],
-    frontend: ["React Native", "TypeScript/JavaScript", "Redux", "CSS-in-JS"],
-    databases: ["PostgreSQL", "MySQL", "SQLite", "MongoDB"],
-    devops: ["Docker Containers", "Apache Kafka", "Git Workflows", "CI/CD Setup"]
+  role: "Full-Stack Engineer",
+  current: "Cross-Platform Mobile Dev Intern @ HAL",
+  portfolio: "https://yashborse.me/",
+  stack: {
+    backend: ["Spring Boot", "Java", "Python", "FastAPI", "Microservices"],
+    mobile: ["React Native", "TypeScript", "Redux", "Kotlin"],
+    data: ["PostgreSQL", "MySQL", "SQLite", "MongoDB"],
+    infra: ["Docker", "Apache Kafka", "AWS", "CI/CD"],
   },
-  
-  engineeringPhilosophy: "Write secure, optimized, and offline-first code that solves real business problems.",
-  
-  measurableImpacts: {
-    auditInspectionErrors: "-45%",
-    auditReworkTime: "-30%",
-    unauthorizedActions: "-70%",
-    complianceScore: "+90%"
-  }
+  philosophy:
+    "Write secure, optimized, offline-first code that solves real problems.",
 };
 ```
 
----
+<br/>
 
-## 📊 **GitHub Analytics & Activity**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+## GitHub Activity
 
 <div align="center">
 
-<img height="185em" src="https://github-readme-stats-fast.vercel.app/api?username=Yashborse4&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Yash's GitHub Stats" />
-<img height="185em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Yashborse4&layout=compact&langs_count=8&theme=tokyonight" alt="Yash's Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Yashborse4&show_icons=true&include_all_commits=true&count_private=true&bg_color=191D26&title_color=A8C7FA&text_color=E6E8EE&icon_color=C9BFFF&border_color=2D3443&border_radius=16" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Yashborse4&show_icons=true&include_all_commits=true&count_private=true&bg_color=F7F9FE&title_color=1A56DB&text_color=1F2937&icon_color=6D28D9&border_color=D5DFEE&border_radius=16" />
+  <img height="182" alt="Yash's GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=Yashborse4&show_icons=true&include_all_commits=true&count_private=true&bg_color=191D26&title_color=A8C7FA&text_color=E6E8EE&icon_color=C9BFFF&border_color=2D3443&border_radius=16" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Yashborse4&layout=compact&langs_count=8&bg_color=191D26&title_color=A8C7FA&text_color=E6E8EE&border_color=2D3443&border_radius=16" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Yashborse4&layout=compact&langs_count=8&bg_color=F7F9FE&title_color=1A56DB&text_color=1F2937&border_color=D5DFEE&border_radius=16" />
+  <img height="182" alt="Yash's Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Yashborse4&layout=compact&langs_count=8&bg_color=191D26&title_color=A8C7FA&text_color=E6E8EE&border_color=2D3443&border_radius=16" />
+</picture>
 
 <br/>
-
-<img src="https://streak-stats.demolab.com/?user=Yashborse4&theme=tokyonight" alt="GitHub Streak Stats" />
-
 <br/>
 
-<img src="https://github-profile-trophy-fork-two.vercel.app/?username=Yashborse4&theme=tokyonight&no-frame=true&margin-w=15" alt="GitHub Trophies" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Yashborse4&background=191D26&border=2D3443&stroke=2D3443&ring=A8C7FA&fire=C9BFFF&currStreakLabel=A8C7FA&sideLabels=E6E8EE&currStreakNum=F1F3F9&sideNums=F1F3F9&dates=9AA3B5&border_radius=16" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Yashborse4&background=F7F9FE&border=D5DFEE&stroke=D5DFEE&ring=1A56DB&fire=6D28D9&currStreakLabel=1A56DB&sideLabels=1F2937&currStreakNum=111827&sideNums=111827&dates=4B5563&border_radius=16" />
+  <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=Yashborse4&background=191D26&border=2D3443&stroke=2D3443&ring=A8C7FA&fire=C9BFFF&currStreakLabel=A8C7FA&sideLabels=E6E8EE&currStreakNum=F1F3F9&sideNums=F1F3F9&dates=9AA3B5&border_radius=16" />
+</picture>
+
+<br/>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-fork-two.vercel.app/?username=Yashborse4&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-fork-two.vercel.app/?username=Yashborse4&theme=flat&no-frame=true&no-bg=true&margin-w=12&column=7" />
+  <img alt="GitHub Trophies" src="https://github-profile-trophy-fork-two.vercel.app/?username=Yashborse4&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=7" />
+</picture>
 
 </div>
 
----
+<br/>
 
-## 🤝 **Let's Collaborate!**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
-Are you looking for a robust Spring Boot backend developer, a fast React Native mobile architect, or a full-stack engineer who is passionate about building scalable, secure enterprise workflows?
+## Let's Connect
+
+Looking for a **Spring Boot** backend engineer, a **React Native** mobile developer, or someone to help build secure, scalable enterprise software? Let's talk.
 
 <div align="center">
 
-**[📩 Send me an Email](mailto:yashborse432005@gmail.com)** &nbsp;•&nbsp; **[💼 Let's Connect on LinkedIn](https://linkedin.com/in/yashborse)**
+<a href="https://yashborse.me/"><strong>Portfolio</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:yashborse432005@gmail.com"><strong>Email</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://linkedin.com/in/yashborse"><strong>LinkedIn</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Yashborse4"><strong>GitHub</strong></a>
+
+<br/>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Yashborse4&color=1A56DB&style=flat&label=Profile+Views" alt="Profile Views" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Yashborse4&color=38bdf8&style=flat-square&label=Profile+Views" alt="Profile views" />
-
-*⭐ Designed with ❤️ by [Yashborse4](https://github.com/Yashborse4) *
+<sub>Designed cleanly with Material 3 Expressive principles by <a href="https://yashborse.me/">Yash Borse</a></sub>
 
 </div>

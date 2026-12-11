@@ -1,0 +1,70 @@
+<svg width="860" height="236" viewBox="0 0 860 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yash Borse — Full-Stack Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171A21"/>
+      <stop offset="55%" stop-color="#1A1E28"/>
+      <stop offset="100%" stop-color="#1E2434"/>
+    </linearGradient>
+    <radialGradient id="blob-a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 44) rotate(135) scale(240 200)">
+      <stop offset="0%" stop-color="#A8C7FA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A8C7FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob-b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(650 220) rotate(-35) scale(220 150)">
+      <stop offset="0%" stop-color="#C9BFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#C9BFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A8C7FA"/>
+      <stop offset="100%" stop-color="#C9BFFF"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect width="860" height="236" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="860" height="236" rx="28" fill="url(#bg-dark)"/>
+    <rect width="860" height="236" fill="url(#blob-a)"/>
+    <rect width="860" height="236" fill="url(#blob-b)"/>
+
+    <!-- Subtle Material 3 Expressive decorative shapes -->
+    <g opacity="0.14">
+      <rect x="676" y="42" width="136" height="136" rx="44" transform="rotate(14 744 110)" stroke="#A8C7FA" stroke-width="1.5"/>
+      <circle cx="770" cy="176" r="46" stroke="#C9BFFF" stroke-width="1.5"/>
+      <path d="M620 66 C636 46, 668 46, 684 66 C700 86, 684 118, 652 118 C620 118, 604 86, 620 66 Z" fill="#A8C7FA"/>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="44" y="34" width="268" height="30" rx="15" fill="#1F3354" stroke="#365180" stroke-width="1"/>
+    <circle cx="62" cy="49" r="4" fill="#6DD58C">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="74" y="53.5" fill="#D3E3FD" font-family="Segoe UI, Roboto, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2">Software Engineer Intern @ HAL</text>
+
+    <!-- Main heading -->
+    <text x="44" y="114" fill="#F1F3F9" font-family="Segoe UI, Roboto, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">Yash Borse</text>
+
+    <!-- Accent pill bar -->
+    <rect x="44" y="128" width="56" height="4" rx="2" fill="url(#accent-bar)"/>
+
+    <!-- Role subtitle -->
+    <text x="44" y="158" fill="#A8C7FA" font-family="Segoe UI, Roboto, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Full-Stack Engineer  ·  Spring Boot &amp; React Native</text>
+
+    <!-- Description -->
+    <text x="44" y="186" fill="#A6B0C3" font-family="Segoe UI, Roboto, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Architecting secure, offline-first software and scalable backend systems.</text>
+
+    <!-- Footer meta chips -->
+    <g font-family="Segoe UI, Roboto, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#C4CCE0">
+      <rect x="44" y="200" width="128" height="22" rx="11" fill="#232834"/>
+      <text x="108" y="214.5" text-anchor="middle">yashborse.me</text>
+
+      <rect x="180" y="200" width="104" height="22" rx="11" fill="#232834"/>
+      <text x="232" y="214.5" text-anchor="middle">India (IST)</text>
+
+      <rect x="292" y="200" width="146" height="22" rx="11" fill="#232834"/>
+      <text x="365" y="214.5" text-anchor="middle">Open to Collaborate</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="858.5" height="234.5" rx="27.25" stroke="#2E3544" stroke-width="1.5"/>
+</svg>
